@@ -33,7 +33,7 @@
     "@gsap/react": "^2.1.2",
     "@hookform/resolvers": "^7.0.9",
     "@lottiefiles/dotlottie-react": "^0.22.3",
-    "@pixi/react": "^8.0.5",
+    "@pixi/react": "^9.0.0",
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.2",
     "@react-three/postprocessing": "^3.2.2",
