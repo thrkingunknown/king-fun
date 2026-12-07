@@ -40,9 +40,9 @@
     "check:dependencies": "bun run scripts/check-workspace-dependencies.mjs"
   },
   "devDependencies": {
-    "@tauri-apps/cli": "^2.12.6",
+    "@tauri-apps/cli": "^2.13.0",
     "@types/node": "^26.6.11",
-    "oxlint": "^1.95.0",
+    "oxlint": "^1.96.0",
     "typescript": "~7.0.2"
   },
   "overrides": {
