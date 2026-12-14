@@ -41,8 +41,8 @@
   },
   "devDependencies": {
     "@tauri-apps/cli": "^2.13.0",
-    "@types/node": "^26.6.11",
-    "oxlint": "^1.96.0",
+    "@types/node": "^26.6.12",
+    "oxlint": "^1.97.0",
     "typescript": "~7.0.2"
   },
   "overrides": {
